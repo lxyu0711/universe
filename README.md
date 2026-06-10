@@ -18,7 +18,7 @@ The Tari Universe ecosystem includes:
 
 ### Download
 
-[Download binaries](https://www.tari.com/downloads/) from [tari.com](https://www.tari.com/). This is the easiest way to run Tari Universe.
+[Download binaries](https://www.tari.com/downloads/) from [tari.com](https://www.tari.com/). Official prebuilt downloads are currently published for Windows and macOS.
 
 ### Install
 
@@ -34,18 +34,7 @@ Open the `.dmg` file and drag Tari Universe to your Applications folder.
 
 #### On Linux
 
-Install the `.deb` package:
-
-```bash
-sudo dpkg -i tari-universe_*.deb
-```
-
-Or run the `.AppImage`:
-
-```bash
-chmod +x Tari-Universe-*.AppImage
-./Tari-Universe-*.AppImage
-```
+Official Linux prebuilt releases are not currently published. If you want to run Tari Universe on Linux, build it from source using the instructions in [Building from source](#building-from-source).
 
 ### Run
 
@@ -103,11 +92,11 @@ npm install
 npm run tauri build
 ```
 
-### Output
+Linux builds are supported from source, but the generated `.deb` and `.AppImage` files are local build artifacts, not official Tari download releases.
 
-Built applications will be in `target/release/bundle/`:
+Built applications will be in `src-tauri/target/release/bundle/`:
 
-- **Linux**: `.deb` and `.AppImage` files
+- **Linux**: locally built `.deb` and `.AppImage` files
 - **Windows**: `.msi` installer
 - **macOS**: `.dmg` and `.app` bundle
 
